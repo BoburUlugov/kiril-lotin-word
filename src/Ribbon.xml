@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabKirilLotin" label="Kiril → Lotin">
+        <group id="grpKirilLotin" label="O'girish">
+          <button id="btnToNewLatin"
+                  label="Yangi lotinga"
+                  size="large"
+                  imageMso="ReplaceDialog"
+                  screentip="Yangi lotinga o'girish"
+                  supertip="Kirill va eski lotin (oʻ, gʻ, sh, ch) matnni yangi lotinga (ö, ğ, ş, ç) o'giradi. Matn belgilangan bo'lsa faqat belgilangan joy, aks holda butun hujjat. Ctrl+Z bilan bir yo'la qaytariladi."
+                  onAction="OnToNewLatin"/>
+          <button id="btnToCyrillic"
+                  label="Kirillga"
+                  size="large"
+                  imageMso="ReplaceDialog"
+                  screentip="Kirillga o'girish"
+                  supertip="Lotin matnni (yangi yoki eski alifbo) kirillga o'giradi. Matn belgilangan bo'lsa faqat belgilangan joy, aks holda butun hujjat. Ctrl+Z bilan bir yo'la qaytariladi."
+                  onAction="OnToCyrillic"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

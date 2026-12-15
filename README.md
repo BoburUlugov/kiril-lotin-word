@@ -51,3 +51,16 @@ Eski lotindan: `oʻ`→`ö`, `gʻ`→`ğ`, `sh`→`ş`, `ch`→`ç`. `s'h` kabi 
 - Rasm ichidagi yozuvlar (surat sifatida qo'yilgan matn) o'girilmaydi
 
 Xato topsangiz, **Issues** bo'limida noto'g'ri o'girilgan so'zni yozing.
+
+## Manba kodi va litsenziya
+Loyiha ochiq, **MIT** litsenziyasi ostida ([LICENSE](LICENSE)): erkin ishlatish, o'zgartirish va tarqatish mumkin.
+
+| Papka | Nima |
+|---|---|
+| `src/` | Word COM nadstroykasi (C#, .NET Framework 4.8): `Translit.cs` (harf o'girish), `WordOps.cs` (hujjat bilan ishlash), `Connect.cs`, `Ribbon.xml` |
+| `installer/` | `.exe` o'rnatuvchi (WinForms) |
+| `tests/` | harf o'girish testlari va Word avtomat testlari |
+| `office-js/` | Office.js versiyasi (Mac, Word Online va AppSource uchun) — ishlab chiqilmoqda |
+
+Yig'ish: `.\build.ps1` (Visual Studio kerak emas, Windows'dagi `csc.exe` ishlatiladi) → `dist\KirilLotin-Setup.exe`.
+Harf o'girish testi: `.\bin\TranslitTest.exe`.

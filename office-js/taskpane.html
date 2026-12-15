@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kiril ↔ Lotin</title>
+  <link rel="stylesheet" href="src/taskpane.css" />
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Kiril ↔ Lotin</h1>
+    <p class="lead">Matn belgilangan bo'lsa faqat belgilangan joy o'giriladi, belgilanmagan bo'lsa butun hujjat.</p>
+
+    <button id="btnNew" class="big" type="button">
+      <span class="t">Yangi lotinga</span>
+      <span class="s">kirill va eski lotin → ö ğ ş ç</span>
+    </button>
+    <button id="btnCyr" class="big" type="button">
+      <span class="t">Kirillga</span>
+      <span class="s">lotin (yangi yoki eski) → кирилл</span>
+    </button>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <details>
+      <summary>Eslatmalar</summary>
+      <ul>
+        <li>Formatlash (qalin, rang, shrift) saqlanadi.</li>
+        <li>Natijani Ctrl+Z (Mac'da Cmd+Z) bilan qaytarish mumkin; katta hujjatda bir necha marta bosish kerak bo'lishi mumkin.</li>
+        <li>"Kirillga" ingliz so'zlarini ham kirillga o'giradi — kerak bo'lsa matnni belgilab ishlating.</li>
+        <li><code>ts</code> har doim <code>ц</code> bo'ladi.</li>
+        <li>Matn maydonlari (text box) hozircha o'girilmaydi.</li>
+      </ul>
+    </details>
+  </main>
+  <script src="src/translit.js"></script>
+  <script src="src/taskpane.js"></script>
+</body>
+</html>
