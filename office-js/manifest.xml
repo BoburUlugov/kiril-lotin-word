@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Kiril ↔ Lotin - Word nadstroykasi (Office.js).
-  Dasturchi sinovi: https://localhost:3000 (node scripts/serve.js).
+  Dasturchi sinovi: https://boburulugov.github.io/kiril-lotin-word/office-js (node scripts/serve.js).
   Haqiqiy hostingga o'tkazish: node scripts/set-host.js https://SIZNING-HOST
 -->
 <OfficeApp
@@ -17,9 +17,9 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Kiril ↔ Lotin"/>
   <Description DefaultValue="Convert Uzbek text between Cyrillic and the new Latin alphabet (ö ğ ş ç). Kirill va eski lotin matnni yangi lotinga, lotinni esa kirillga o'giradi."/>
-  <IconUrl DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://localhost:3000/assets/icon-64.png"/>
-  <SupportUrl DefaultValue="https://localhost:3000/support.html"/>
+  <IconUrl DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/assets/icon-64.png"/>
+  <SupportUrl DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/support.html"/>
 
   <Hosts>
     <Host Name="Document"/>
@@ -32,7 +32,7 @@
   </Requirements>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://localhost:3000/taskpane.html"/>
+    <SourceLocation DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/taskpane.html"/>
   </DefaultSettings>
 
   <Permissions>ReadWriteDocument</Permissions>
@@ -75,12 +75,12 @@
 
     <Resources>
       <bt:Images>
-        <bt:Image id="Icon.16" DefaultValue="https://localhost:3000/assets/icon-16.png"/>
-        <bt:Image id="Icon.32" DefaultValue="https://localhost:3000/assets/icon-32.png"/>
-        <bt:Image id="Icon.80" DefaultValue="https://localhost:3000/assets/icon-80.png"/>
+        <bt:Image id="Icon.16" DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/assets/icon-80.png"/>
       </bt:Images>
       <bt:Urls>
-        <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:3000/taskpane.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://boburulugov.github.io/kiril-lotin-word/office-js/taskpane.html"/>
       </bt:Urls>
       <bt:ShortStrings>
         <bt:String id="Group.Label" DefaultValue="Kiril ↔ Lotin"/>
